@@ -1,6 +1,6 @@
 # Hi, I'm Sakthivel Rajendran 👋
 
-**Data Analyst Intern/ Apprentice | Business Analysis | Python · SQL · Power BI**  
+**Data Analyst Intern/ Alternance | Business Analysis | Python · SQL · Power BI**  
 📍 Based in Paris, France
 
 ### 🚀 Professional Summary
